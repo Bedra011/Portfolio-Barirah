@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>بريرة جمال المحسي | Barirah Almhasy — CS Student, Designer & Builder</title>
+<meta name="description" content="طالبة علوم حاسب بجامعة نجران، مصممة جرافيك وواجهات UI/UX، وبانية مشاريع في الذكاء الاصطناعي والبيانات والهاكثونات.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+:root{--bg:#FAF6EF;--ink:#2b2b2b;--green:#35523A;--pink:#c4607a;--teal:#5cb8ac;--gold:#d4a94f;--yellow:#FFF3BF;--lilac:#E2D1F3;--mint:#D1E7DD;--rose:#F8D7DA}
+html{scroll-behavior:smooth}
+body{background-color:var(--bg);font-family:'IBM Plex Sans Arabic',sans-serif;color:var(--green);background-image:radial-gradient(#e0ddd7 1.5px,transparent 1.5px);background-size:24px 24px}
+.font-brand{font-family:'Fredoka','IBM Plex Sans Arabic',sans-serif}
+.card{background:#fff;border:3px solid var(--ink);box-shadow:6px 6px 0 0 var(--ink);border-radius:22px;transition:transform .25s cubic-bezier(.175,.885,.32,1.275),box-shadow .25s}
+.card:hover{transform:translateY(-5px) rotate(-.4deg);box-shadow:9px 9px 0 0 var(--ink)}
+.badge{border:2px solid var(--ink);padding:.4rem 1rem;border-radius:999px;font-weight:700;background:#fff;box-shadow:3px 3px 0 0 var(--ink);display:inline-flex;align-items:center;gap:6px;font-size:.85rem;transition:transform .2s}
+.badge:hover{transform:scale(1.06) rotate(2deg)}
+.tag{border:1.5px solid var(--ink);border-radius:999px;padding:.15rem .65rem;font-size:.72rem;font-weight:600;background:#fff}
+.pill{font-size:.72rem;font-weight:700;background:#fff;border:1.5px solid var(--ink);border-radius:999px;padding:.2rem .75rem;display:inline-block}
+.section-title{font-family:'Fredoka','IBM Plex Sans Arabic',sans-serif;font-weight:700;font-size:1.9rem;margin-bottom:2rem;display:flex;align-items:center;gap:.6rem}
+.shot{border:3px solid var(--ink);border-radius:18px;overflow:hidden;background:#111;box-shadow:6px 6px 0 0 var(--ink);cursor:zoom-in;transition:transform .25s}
+.shot:hover{transform:translateY(-4px) rotate(.4deg)}
+.shot img{width:100%;height:100%;object-fit:cover;display:block}
+#lightbox{position:fixed;inset:0;background:rgba(20,20,20,.88);display:none;align-items:center;justify-content:center;z-index:100;padding:2rem;cursor:zoom-out}
+#lightbox.open{display:flex}
+#lightbox img{max-width:100%;max-height:90vh;border-radius:14px;border:3px solid #fff}
+a.link{text-decoration:underline;text-underline-offset:3px;font-weight:600}
+</style>
+</head>
+<body class="px-4 md:px-8 py-6">
+<div class="max-w-6xl mx-auto">
+
+<nav class="sticky top-4 z-50 mb-12">
+<div class="card bg-white/90 backdrop-blur-md px-5 py-3 flex justify-between items-center max-w-5xl mx-auto">
+<span class="font-brand font-bold text-xl md:text-2xl">بريرة المحسي ✦</span>
+<div class="hidden md:flex gap-5 font-semibold text-sm">
+<a href="#design" class="hover:text-[#c4607a]">التصاميم</a>
+<a href="#projects" class="hover:text-[#c4607a]">المشاريع</a>
+<a href="#experience" class="hover:text-[#c4607a]">الخبرات</a>
+<a href="#volunteering" class="hover:text-[#c4607a]">التطوع</a>
+<a href="#awards" class="hover:text-[#c4607a]">الجوائز</a>
+<a href="#skills" class="hover:text-[#c4607a]">المهارات</a>
+</div>
+<a href="#contact" class="badge bg-[#FFF3BF]">تواصل معي 💌</a>
+</div>
+</nav>
+
+<header id="about" class="grid md:grid-cols-12 gap-8 items-stretch mb-20">
+<div class="md:col-span-8 card p-8 md:p-12 bg-[#FFF3BF]">
+<span class="pill mb-4">👋 أهلاً، أنا بريرة</span>
+<h1 class="text-4xl md:text-6xl font-brand font-bold mt-4 mb-4 leading-tight">بريرة جمال المحسي</h1>
+<p class="text-lg md:text-xl font-semibold mb-3 text-[#2c4330]">طالبة علوم حاسب · مصممة جرافيك و UI/UX · بانية مشاريع في الذكاء الاصطناعي والبيانات</p>
+<p class="text-base leading-relaxed mb-8 text-[#2c4330]">أدرس علوم الحاسب في جامعة نجران (2024–2028)، وأشتغل في المنطقة اللي يلتقي فيها الذكاء الاصطناعي والبيانات والتصميم. أحوّل الأفكار إلى نماذج تشتغل تحت ضغط الهاكثونات، وأصمم الهوية البصرية للأندية والفعاليات، وأشرح التقنية بطريقة يفهمها الكل.</p>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-3 mb-8">
+<div class="bg-white p-3 rounded-xl border-2 border-black shadow-[3px_3px_0_0_#000] text-center"><span class="font-brand font-bold text-2xl block text-[#c4607a]">96,000+</span><span class="text-xs font-semibold">طالب ساهمت في توجيههم</span></div>
+<div class="bg-white p-3 rounded-xl border-2 border-black shadow-[3px_3px_0_0_#000] text-center"><span class="font-brand font-bold text-2xl block text-[#5cb8ac]">Top 10</span><span class="text-xs font-semibold">LEAP 2024</span></div>
+<div class="bg-white p-3 rounded-xl border-2 border-black shadow-[3px_3px_0_0_#000] text-center"><span class="font-brand font-bold text-2xl block text-[#d4a94f]">Top 50</span><span class="text-xs font-semibold">ImpactThon 2026</span></div>
+<div class="bg-white p-3 rounded-xl border-2 border-black shadow-[3px_3px_0_0_#000] text-center"><span class="font-brand font-bold text-2xl block text-[#35523A]">150+</span><span class="text-xs font-semibold">طالبة في التوعية بالذكاء الاصطناعي</span></div>
+</div>
+<div class="flex flex-wrap gap-3">
+<a href="#design" class="badge bg-[#35523A] text-white">شوف تصاميمي 🎨</a>
+<a href="#projects" class="badge">المشاريع 🚀</a>
+<a href="https://github.com/Bedra011" target="_blank" class="badge">GitHub</a>
+<a href="https://www.linkedin.com/in/barirah-almhasy-a57a0b300" target="_blank" class="badge">LinkedIn</a>
+</div>
+</div>
+<div class="md:col-span-4 card bg-[#E2D1F3] p-8 flex flex-col items-center justify-center text-center">
+<div class="w-36 h-36 rounded-full bg-[#f3e8ff] border-4 border-black flex items-center justify-center text-7xl shadow-[4px_4px_0_0_#000] mb-5">👩‍💻</div>
+<span class="font-brand font-bold text-lg mb-3">تطوير · تصميم · قيادة</span>
+<div class="flex flex-wrap justify-center gap-2">
+<span class="tag">AI & Data</span><span class="tag">UI/UX</span><span class="tag">Graphic Design</span><span class="tag">Hackathons</span><span class="tag">Cybersecurity</span>
+</div>
+<p class="text-xs font-semibold mt-5">📍 الرياض / نجران — متاحة للتدريب التعاوني</p>
+</div>
+</header>
+
+<section id="design" class="mb-20">
+<h2 class="section-title"><span>🎨</span> التصميم الجرافيكي</h2>
+<div class="card p-6 md:p-8 bg-white mb-8">
+<p class="leading-relaxed">قائدة فريق التصميم في نادي الثقافة والفنون، ومصممة في نادي طويق بجامعة نجران. أبني الهويات البصرية للأندية والفعاليات والهاكثونات: إعلانات، بطاقات، رول أب، عروض تقديمية، وصفحات مشاريع. من أعمالي بوستر لأحد المشاريع الفائزة بالذهبية في معرض سيف 2026.</p>
+<div class="flex flex-wrap gap-2 mt-4"><span class="tag">Canva</span><span class="tag">Figma</span><span class="tag">Illustrator</span><span class="tag">Brand Identity</span><span class="tag">Social Media</span><span class="tag">Pitch Decks</span></div>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-6 gap-5">
+<figure class="col-span-2 md:col-span-4"><div class="shot aspect-video"><img src="designs/sada-pitch.jpg" alt="عرض مشروع صدى — هاكثون حلول الاتصالات 2026" loading="lazy"></div><figcaption class="text-sm font-semibold mt-2">عرض مشروع «صدى» — تليثون 2026</figcaption></figure>
+<figure class="col-span-1 md:col-span-2"><div class="shot aspect-[3/5] md:aspect-auto md:h-[calc(100%-1.75rem)]"><img src="designs/tuwaiq-rollup.jpg" alt="رول أب نادي طويق" loading="lazy"></div><figcaption class="text-sm font-semibold mt-2">رول أب نادي طويق</figcaption></figure>
+<figure class="col-span-1 md:col-span-2"><div class="shot aspect-square"><img src="designs/digicraft-countdown.jpg" alt="إعلان العد التنازلي لفعالية DigiCraft" loading="lazy"></div><figcaption class="text-sm font-semibold mt-2">حملة DigiCraft — نادي طويق</figcaption></figure>
+<figure class="col-span-1 md:col-span-2"><div class="shot aspect-square"><img src="designs/replit-hackathon.jpg" alt="بطاقة ترشيح هاكثون Replit" loading="lazy" style="object-position:top"></div><figcaption class="text-sm font-semibold mt-2">هاكثون Replit الجامعي</figcaption></figure>
+<figure class="col-span-2 md:col-span-2"><div class="shot aspect-square md:aspect-square"><img src="designs/cultural-club-welcome.jpg" alt="اللقاء القيادي الأول لنادي الثقافة والفنون 2026" loading="lazy"></div><figcaption class="text-sm font-semibold mt-2">اللقاء القيادي الأول — نادي الثقافة والفنون</figcaption></figure>
+<figure class="col-span-2 md:col-span-6"><div class="shot aspect-video md:aspect-[21/9]"><img src="designs/marathon-app.jpg" alt="عرض تطبيق الماراثون الثقافي الفني" loading="lazy"></div><figcaption class="text-sm font-semibold mt-2">عرض منصة الماراثون الثقافي الفني — هندسة البرمجيات</figcaption></figure>
+</div>
+</section>
+
+<section id="projects" class="mb-20">
+<h2 class="section-title"><span>🚀</span> المشاريع</h2>
+<div class="grid md:grid-cols-2 gap-7">
+<div class="card p-7 bg-[#D1E7DD]">
+<div class="flex justify-between items-start mb-3"><span class="pill">ديسمبر 2026</span><span class="text-2xl">📡</span></div>
+<h3 class="text-2xl font-brand font-bold mb-2">صدى · Sada</h3>
+<p class="text-sm leading-relaxed mb-4">نظام يكتشف عملاء الاتصالات اللي يعانون بصمت قبل ما يغادرون، يشخّص السبب، ويقترح أرخص حل. شاركنا فيه في تليثون — هاكثون حلول الاتصالات 2026، المسار الثاني: تيسير خدمة العملاء.</p>
+<div class="flex flex-wrap gap-2 mb-4"><span class="tag">Next.js</span><span class="tag">TypeScript</span><span class="tag">Python API</span><span class="tag">ML</span></div>
+<a class="link text-sm" href="https://github.com/Bedra011/sada-network-intelligence" target="_blank">الكود على GitHub ←</a>
+</div>
+<div class="card p-7 bg-[#FFF3BF]">
+<div class="flex justify-between items-start mb-3"><span class="pill">نوفمبر 2026</span><span class="text-2xl">🎭</span></div>
+<h3 class="text-2xl font-brand font-bold mb-2">منصة الماراثون الثقافي الفني</h3>
+<p class="text-sm leading-relaxed mb-4">الموقع الرسمي للتسجيل في الماراثون الثقافي الفني بجامعة نجران 2027 للكتّاب والفنانين والمصممين. شهر كامل من التخطيط والبحث والتصميم والتنفيذ مع فريق من 3.</p>
+<div class="flex flex-wrap gap-2 mb-4"><span class="tag">Web App</span><span class="tag">UI/UX</span><span class="tag">Software Engineering</span></div>
+<a class="link text-sm" href="https://nubrrmarathon.com" target="_blank">nubrrmarathon.com ←</a>
+</div>
+<div class="card p-7 bg-[#E2D1F3]">
+<div class="flex justify-between items-start mb-3"><span class="pill">يوليو 2026</span><span class="text-2xl">🏦</span></div>
+<h3 class="text-2xl font-brand font-bold mb-2">مِدْ · Open Banking Data Enrichment</h3>
+<p class="text-sm leading-relaxed mb-4">واجهة B2B لإثراء بيانات المصرفية المفتوحة في السعودية، بمحرك هجين يجمع Redis caching والبحث الدلالي المتجه ونموذج لغوي محلي (SLM) لتنظيف بيانات نقاط البيع. هاكثون بنك الإنماء — أكاديمية طويق.</p>
+<div class="flex flex-wrap gap-2"><span class="tag">Redis</span><span class="tag">Vector Search</span><span class="tag">SLM</span><span class="tag">API</span></div>
+</div>
+<div class="card p-7 bg-[#F8D7DA]">
+<div class="flex justify-between items-start mb-3"><span class="pill">نوفمبر 2026</span><span class="text-2xl">🎮</span></div>
+<h3 class="text-2xl font-brand font-bold mb-2">Play Run — لعبة لنادي طويق</h3>
+<p class="text-sm leading-relaxed mb-4">برمجت اللعبة، وصممت إعلانها، واقترحت اسم البرنامج.</p>
+<div class="flex flex-wrap gap-2 mb-4"><span class="tag">HTML</span><span class="tag">JavaScript</span><span class="tag">Game Design</span></div>
+<a class="link text-sm" href="https://bedra011.github.io/play-run1/" target="_blank">جرّب اللعبة ←</a>
+</div>
+<div class="card p-7 bg-white">
+<div class="flex justify-between items-start mb-3"><span class="pill">مشروع شخصي</span><span class="text-2xl">💼</span></div>
+<h3 class="text-2xl font-brand font-bold mb-2">SME Pulse AI</h3>
+<p class="text-sm leading-relaxed mb-4">مستشار مالي ذكي بالذكاء الاصطناعي التوليدي للمنشآت الصغيرة في السعودية.</p>
+<div class="flex flex-wrap gap-2 mb-4"><span class="tag">Python</span><span class="tag">Gen-AI</span></div>
+<a class="link text-sm" href="https://github.com/Bedra011/sme-pulse-ai" target="_blank">الكود على GitHub ←</a>
+</div>
+<div class="card p-7 bg-white">
+<div class="flex justify-between items-start mb-3"><span class="pill">مارس 2024</span><span class="text-2xl">🏆</span></div>
+<h3 class="text-2xl font-brand font-bold mb-2">تطبيق «وجه» السياحي</h3>
+<p class="text-sm leading-relaxed mb-4">تطبيق سياحي ذكي لاكتشاف الوجهات والخصومات وحجز التذاكر. صممت الواجهات وتدفق المستخدم والشعار والعرض. تأهلنا ضمن أفضل 10 فرق على مستوى المملكة في برنامج Future Disruptors — LEAP 2024.</p>
+<div class="flex flex-wrap gap-2"><span class="tag">Figma</span><span class="tag">UI/UX</span><span class="tag">Branding</span></div>
+</div>
+<div class="card p-7 bg-white md:col-span-2">
+<div class="flex justify-between items-start mb-3"><span class="pill">نوفمبر 2025</span><span class="text-2xl">🗄️</span></div>
+<h3 class="text-xl font-brand font-bold mb-2">قاعدة بيانات إدارة الروضة (SQL)</h3>
+<p class="text-sm leading-relaxed">صممنا كفريق من 4 قاعدة بيانات لإدارة سجلات الأطفال وأولياء الأمور والحضور والرسوم والفصول.</p>
+</div>
+</div>
+</section>
+
+<section id="experience" class="mb-20">
+<h2 class="section-title"><span>🧭</span> الخبرات والقيادة</h2>
+<div class="grid md:grid-cols-3 gap-6">
+<div class="card p-6 border-t-8 border-t-[#c4607a]">
+<span class="pill">سبتمبر 2026 — الآن</span>
+<h3 class="text-xl font-brand font-bold mt-3">نائبة قائد النادي وقائدة فريق التصميم</h3>
+<p class="text-sm text-gray-700 mb-3">نادي الثقافة والفنون — جامعة نجران</p>
+<p class="text-sm leading-relaxed">أقود فريق التصميم وأبني الهوية البصرية ومواد الفعاليات، وقدّمت الاجتماع الأول للنادي لعام 2026–2027.</p>
+</div>
+<div class="card p-6 border-t-8 border-t-[#7b4fc4]">
+<span class="pill">2026 — الآن</span>
+<h3 class="text-xl font-brand font-bold mt-3">مصممة ومتطوعة</h3>
+<p class="text-sm text-gray-700 mb-3">نادي طويق — جامعة نجران</p>
+<p class="text-sm leading-relaxed">إعلانات الفعاليات والهاكثونات والرول أب وبطاقات الهيكلة، ومساهمة في ورشة «مدخل إلى الإعلام الرقمي».</p>
+</div>
+<div class="card p-6 border-t-8 border-t-[#5cb8ac]">
+<span class="pill">2019 — 2025</span>
+<h3 class="text-xl font-brand font-bold mt-3">مشرفة (عن بُعد)</h3>
+<p class="text-sm text-gray-700 mb-3">أكاديمية الحوت</p>
+<p class="text-sm leading-relaxed">إشراف على مجتمع تعليمي لطلاب الثانوية في القدرات والتحصيلي والتوجيه، وتدريب المشرفين، والمساهمة في توجيه أكثر من 96,000 طالب وطالبة.</p>
+</div>
+</div>
+</section>
+
+<section id="volunteering" class="mb-20">
+<h2 class="section-title"><span>🤝</span> التطوع والتوعية</h2>
+<div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+<div class="card p-6 bg-[#F8D7DA]"><span class="pill">ديسمبر 2025</span><h3 class="font-brand font-bold text-lg mt-3 mb-1">سفيرة تطوع</h3><p class="text-xs font-semibold mb-2">هيئة الهلال الأحمر السعودي</p><p class="text-sm">كُرّمت ضمن سفراء التطوع في الهلال الأحمر.</p></div>
+<div class="card p-6 bg-[#FFF3BF]"><span class="pill">أبريل 2026</span><h3 class="font-brand font-bold text-lg mt-3 mb-1">مرشدة توعية بالذكاء الاصطناعي</h3><p class="text-xs font-semibold mb-2">نادي الذكاء الاصطناعي — فعالية شفرة</p><p class="text-sm">توعية أكثر من 150 طالبة بالذكاء الاصطناعي، و100 ساعة تطوع في فصل واحد.</p></div>
+<div class="card p-6 bg-[#E2D1F3]"><span class="pill">أكتوبر 2025</span><h3 class="font-brand font-bold text-lg mt-3 mb-1">مقدّمة جلسة «الهندسة الاجتماعية في الاختراق»</h3><p class="text-xs font-semibold mb-2">نادي الأمن السيبراني</p><p class="text-sm">جلسة حضورية لأكثر من 50 حاضرة عن التوعية وطرق الوقاية.</p></div>
+<div class="card p-6 bg-[#D1E7DD]"><span class="pill">أكتوبر 2025</span><h3 class="font-brand font-bold text-lg mt-3 mb-1">قائدة ركن الذكاء الاصطناعي والصحة النفسية</h3><p class="text-xs font-semibold mb-2">نادي الذكاء الاصطناعي</p><p class="text-sm">ركن توعوي لـ100 طالبة من الكلية الطبية.</p></div>
+<div class="card p-6 bg-white"><span class="pill">نوفمبر 2025</span><h3 class="font-brand font-bold text-lg mt-3 mb-1">أمينة مكتبة متطوعة</h3><p class="text-xs font-semibold mb-2">بيت الثقافة — نجران</p><p class="text-sm">تطوع في المكتبة العامة.</p></div>
+<div class="card p-6 bg-white"><span class="pill">2025 — 2026</span><h3 class="font-brand font-bold text-lg mt-3 mb-1">عضو فعّال في الأندية التقنية</h3><p class="text-xs font-semibold mb-2">البرمجة · الذكاء الاصطناعي · الأمن السيبراني · IEEE</p><p class="text-sm">ورش وأركان تقنية ومبادرات توعوية.</p></div>
+</div>
+</section>
+
+<section id="awards" class="mb-20">
+<h2 class="section-title"><span>🏆</span> الجوائز والشهادات</h2>
+<div class="grid md:grid-cols-3 gap-6 mb-8">
+<div class="card p-6 bg-[#FFF3BF]"><span class="text-3xl block mb-2">🥇</span><h3 class="font-brand font-bold text-lg mb-1">أفضل 10 فرق على مستوى المملكة</h3><p class="text-xs">Future Disruptors — LEAP 2024</p></div>
+<div class="card p-6 bg-[#D1E7DD]"><span class="text-3xl block mb-2">🚀</span><h3 class="font-brand font-bold text-lg mb-1">أفضل 50 فريق — ImpactThon</h3><p class="text-xs">قائدة فريق «أبعاد» — Engineering 360</p></div>
+<div class="card p-6 bg-[#E2D1F3]"><span class="text-3xl block mb-2">♟️</span><h3 class="font-brand font-bold text-lg mb-1">المركز الأول في الشطرنج</h3><p class="text-xs">على مستوى الجامعة، ومشاركة في بطولة الاتحاد السعودي للرياضة الجامعية</p></div>
+<div class="card p-6 bg-white"><span class="text-3xl block mb-2">🌟</span><h3 class="font-brand font-bold text-lg mb-1">شهادة تقدير — 100 ساعة تطوع</h3><p class="text-xs">نادي الذكاء الاصطناعي، 2026</p></div>
+<div class="card p-6 bg-white"><span class="text-3xl block mb-2">🎨</span><h3 class="font-brand font-bold text-lg mb-1">شهادة تقدير للبصمة الإبداعية</h3><p class="text-xs">نادي طويق، 2026</p></div>
+<div class="card p-6 bg-white"><span class="text-3xl block mb-2">💻</span><h3 class="font-brand font-bold text-lg mb-1">شهادة تقدير</h3><p class="text-xs">نادي البرمجة، 2026</p></div>
+</div>
+<div class="card p-6 md:p-8 bg-white">
+<h3 class="font-brand font-bold text-lg mb-4">الشهادات والدورات</h3>
+<div class="flex flex-wrap gap-3">
+<span class="badge">🤖 Introduction to Modern AI — Cisco</span>
+<span class="badge">🎮 Unity & 2D Game Basics — GDG</span>
+<span class="badge">🧠 AI & Gen-AI Learning Plan — IBM SkillsBuild</span>
+<span class="badge">🔗 IoT Cumulocity & webMethods — Software AG</span>
+<span class="badge">🎯 UI/UX — Udemy</span>
+<span class="badge">🛡️ Capture the Flag — Cybersecurity</span>
+<span class="badge">💡 Programming Courses — منصة سطر</span>
+</div>
+</div>
+</section>
+
+<section id="skills" class="mb-20">
+<h2 class="section-title"><span>✨</span> المهارات</h2>
+<div class="card p-8 bg-white grid md:grid-cols-2 gap-8">
+<div><h4 class="font-brand font-bold text-sm text-gray-500 mb-3">البرمجة والتقنيات</h4><div class="flex flex-wrap gap-3"><span class="badge">🐍 Python</span><span class="badge">☕ Java</span><span class="badge">⚡ C++</span><span class="badge">📊 SQL</span><span class="badge">🌐 HTML/CSS/JS</span><span class="badge">⚛️ Next.js</span></div></div>
+<div><h4 class="font-brand font-bold text-sm text-gray-500 mb-3">التصميم</h4><div class="flex flex-wrap gap-3"><span class="badge">🎨 Figma</span><span class="badge">✨ Canva</span><span class="badge">🖌️ Illustrator</span><span class="badge">🧩 Brand Identity</span><span class="badge">📱 UI/UX</span></div></div>
+<div><h4 class="font-brand font-bold text-sm text-gray-500 mb-3">المجالات</h4><div class="flex flex-wrap gap-3"><span class="badge">🧠 الذكاء الاصطناعي</span><span class="badge">📉 تحليل البيانات</span><span class="badge">🗄️ قواعد البيانات</span><span class="badge">🛡️ الأمن السيبراني</span></div></div>
+<div><h4 class="font-brand font-bold text-sm text-gray-500 mb-3">شخصية ولغات</h4><div class="flex flex-wrap gap-3"><span class="badge">👑 القيادة</span><span class="badge">🎤 التقديم</span><span class="badge">🌱 الإرشاد</span><span class="badge">⏱️ العمل تحت الضغط</span><span class="badge">العربية (الأم)</span><span class="badge">English (Good)</span></div></div>
+</div>
+</section>
+
+<section id="contact" class="card p-8 md:p-12 bg-[#35523A] text-white text-center mb-12">
+<h2 class="text-3xl md:text-5xl font-brand font-bold mb-4 text-[#FFF3BF]">خلّنا نصنع شيء مميز ✨</h2>
+<p class="max-w-xl mx-auto mb-8 text-[#FAF6EF]">متاحة لفرص التدريب التعاوني والمشاريع في الذكاء الاصطناعي والبيانات و UI/UX والتصميم.</p>
+<div class="flex flex-wrap justify-center gap-4">
+<a href="mailto:barirah.jm@gmail.com" class="badge bg-[#FFF3BF] text-[#35523A]">barirah.jm@gmail.com ✉️</a>
+<a href="https://www.linkedin.com/in/barirah-almhasy-a57a0b300" target="_blank" class="badge text-[#35523A]">LinkedIn 🔗</a>
+<a href="https://github.com/Bedra011" target="_blank" class="badge text-[#35523A]">GitHub 💻</a>
+<a href="https://x.com/be_2do" target="_blank" class="badge text-[#35523A]">X 𝕏</a>
+</div>
+</section>
+
+<footer class="text-center font-semibold text-xs py-6 text-gray-600">© 2026 بريرة جمال المحسي — الرياض، المملكة العربية السعودية 🇸🇦</footer>
+</div>
+
+<div id="lightbox"><img alt=""></div>
+<script>
+const lb=document.getElementById('lightbox'),lbi=lb.querySelector('img');
+document.querySelectorAll('.shot img').forEach(i=>i.addEventListener('click',()=>{lbi.src=i.src;lbi.alt=i.alt;lb.classList.add('open')}));
+lb.addEventListener('click',()=>lb.classList.remove('open'));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('open')});
+</script>
+</body>
+</html>
